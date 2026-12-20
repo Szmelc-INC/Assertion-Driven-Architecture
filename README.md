@@ -480,7 +480,7 @@ type LLM interface {
 
 ```sh
 curl -fsSL https://szmelc-inc.github.io/SAUR/add | sudo bash   # once: adds [saur] to pacman.conf
-sudo pacman -S ada-agent-git
+sudo pacman -S ada-agent
 ```
 
 **Nix**:

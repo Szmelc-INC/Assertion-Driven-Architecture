@@ -12,7 +12,7 @@
       packages = forAllSystems (pkgs: rec {
         ada-agent = pkgs.buildGoModule {
           pname = "ada-agent";
-          version = "0-unstable-${self.shortRev or self.dirtyShortRev or "dirty"}";
+          version = "0.1.0-unstable-${self.shortRev or self.dirtyShortRev or "dirty"}";
           src = ./.;
           vendorHash = "sha256-oZ6wWZ+DEYMksB4m82ogTjyZnCs5yOjUD0+qmyJtOC4=";
           subPackages = [ "cmd/ada" "cmd/adax" ];
