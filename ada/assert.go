@@ -7,7 +7,6 @@ import (
 	"regexp"
 	"strconv"
 	"strings"
-	"syscall"
 )
 
 // maxFSRead bounds how many bytes a `contains:` content assertion reads from a
@@ -362,11 +361,11 @@ func checkFS(pattern string) bool {
 	case "file", "regular":
 		return info.Mode().IsRegular()
 	case "writable":
-		return syscall.Access(npath, accessW) == nil
+		return access(npath, accessW)
 	case "readable":
-		return syscall.Access(npath, accessR) == nil
+		return access(npath, accessR)
 	case "executable":
-		return syscall.Access(npath, accessX) == nil
+		return access(npath, accessX)
 	}
 	// A content predicate proves WHAT is in the file, by reading it independently.
 	if re, ok := fsContentPattern(spec); ok {

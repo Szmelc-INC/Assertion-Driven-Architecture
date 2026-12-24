@@ -24,7 +24,7 @@ func alwaysFailsLLM(seen *[]*AnomalyPayload) *MockLLM {
 // route change (Hard Context Fork) rather than letting the model re-send forever.
 func TestAttemptBudgetForcesFork(t *testing.T) {
 	orch := NewOrchestrator("impossible", alwaysFailsLLM(nil), NewRuntime())
-	orch.MaxStuck = 0    // isolate the attempt/route budget from the coarse stuck guard
+	orch.MaxStuck = 0     // isolate the attempt/route budget from the coarse stuck guard
 	orch.MaxEntropy = 100 // prevent entropy from forking before the attempt budget triggers
 	orch.MaxAttemptsPerTask = 3
 	orch.MaxRoutes = 1 // one fork is enough to exhaust the routes
