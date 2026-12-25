@@ -4,7 +4,7 @@ import (
 	"context"
 	"time"
 
-	ada "github.com/serainox420/assertion-driven-architecture/ada"
+	ada "github.com/Szmelc-INC/assertion-driven-architecture/ada"
 )
 
 // RunResult is the outcome of a flat or planning run, in a form both the CLI

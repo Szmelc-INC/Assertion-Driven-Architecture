@@ -14,7 +14,7 @@ import (
 	"syscall"
 	"time"
 
-	ada "github.com/serainox420/assertion-driven-architecture/ada"
+	ada "github.com/Szmelc-INC/assertion-driven-architecture/ada"
 )
 
 // signalContext returns a context cancelled on Ctrl-C / SIGTERM, for a clean,

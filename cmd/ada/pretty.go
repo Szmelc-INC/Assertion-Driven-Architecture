@@ -8,7 +8,7 @@ import (
 	"strings"
 	"time"
 
-	ada "github.com/serainox420/assertion-driven-architecture/ada"
+	ada "github.com/Szmelc-INC/assertion-driven-architecture/ada"
 )
 
 // painter wraps text in ANSI SGR codes when enabled, and is a no-op otherwise.

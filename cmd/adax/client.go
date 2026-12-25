@@ -10,7 +10,7 @@ import (
 	"strings"
 	"time"
 
-	ada "github.com/serainox420/assertion-driven-architecture/ada"
+	ada "github.com/Szmelc-INC/assertion-driven-architecture/ada"
 )
 
 // Client is a configurable Ollama driver. Unlike ada.OllamaLLM (which hard-codes

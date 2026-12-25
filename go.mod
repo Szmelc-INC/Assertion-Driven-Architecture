@@ -1,4 +1,4 @@
-module github.com/serainox420/assertion-driven-architecture
+module github.com/Szmelc-INC/assertion-driven-architecture
 
 go 1.25.0
 

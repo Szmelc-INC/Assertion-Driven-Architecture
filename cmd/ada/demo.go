@@ -6,7 +6,7 @@ import (
 	"os"
 	"path/filepath"
 
-	ada "github.com/serainox420/assertion-driven-architecture/ada"
+	ada "github.com/Szmelc-INC/assertion-driven-architecture/ada"
 )
 
 // runDemo exercises the full loop offline with a scripted MockLLM, against a real

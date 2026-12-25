@@ -8,7 +8,7 @@ import (
 	"strconv"
 	"strings"
 
-	ada "github.com/serainox420/assertion-driven-architecture/ada"
+	ada "github.com/Szmelc-INC/assertion-driven-architecture/ada"
 )
 
 // Tool is a user-registered, reusable command capability. Enabled tools are
