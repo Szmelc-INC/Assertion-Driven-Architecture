@@ -1,7 +1,7 @@
 # Maintainer: SilverX <serainox@gmail.com>
 pkgname=ada-agent
 _repo=Assertion-Driven-Architecture
-pkgver=0.1.0
+pkgver=0.2.0
 pkgrel=1
 pkgdesc="ADA: assertion-driven main loop for LLM agents (CLI + interactive TUI)"
 arch=('x86_64' 'aarch64')
