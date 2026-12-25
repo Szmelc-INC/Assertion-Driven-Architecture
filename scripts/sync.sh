@@ -22,7 +22,7 @@
 source "$(dirname "${BASH_SOURCE[0]}")/lib.sh"
 
 # Last-resort remote when none is configured and none is passed.
-DEFAULT_REMOTE="${ADA_SYNC_REMOTE:-https://github.com/serainox420/Assertion-Driven-Architecture.git}"
+DEFAULT_REMOTE="${ADA_SYNC_REMOTE:-https://github.com/Szmelc-INC/Assertion-Driven-Architecture.git}"
 
 main() {
   require git

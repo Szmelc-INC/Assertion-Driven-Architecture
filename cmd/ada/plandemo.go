@@ -7,7 +7,7 @@ import (
 	"path/filepath"
 	"strings"
 
-	ada "github.com/serainox420/assertion-driven-architecture/ada"
+	ada "github.com/Szmelc-INC/assertion-driven-architecture/ada"
 )
 
 // runPlanDemo shows planning mode offline: a scripted planner decomposes an
